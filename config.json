@@ -1,0 +1,195 @@
+{
+  "bot_name": "Bot OKX 5",
+  "brain": "BOT 1",
+  "exchange": "OKX Futures",
+  "timeframe": "M15",
+  "leverage_default": 10,
+  "leverage_max": 20,
+  "risk_pct_default": 1.0,
+  "min_notional_usdt": 10,
+  "coins": [
+    {
+      "symbol": "BTCUSDT",
+      "code": "BTC",
+      "lot": 0.001,
+      "min_qty": 0.001,
+      "ctVal": 0.01
+    },
+    {
+      "symbol": "ETHUSDT",
+      "code": "ETH",
+      "lot": 0.01,
+      "min_qty": 0.01,
+      "ctVal": 0.1
+    },
+    {
+      "symbol": "OKBUSDT",
+      "code": "OKB",
+      "lot": 0.01,
+      "min_qty": 0.01,
+      "ctVal": 1
+    },
+    {
+      "symbol": "SOLUSDT",
+      "code": "SOL",
+      "lot": 0.1,
+      "min_qty": 0.1,
+      "ctVal": 1
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "code": "DOGE",
+      "lot": 1,
+      "min_qty": 1,
+      "ctVal": 10
+    },
+    {
+      "symbol": "XRPUSDT",
+      "code": "XRP",
+      "lot": 1,
+      "min_qty": 1,
+      "ctVal": 10
+    },
+    {
+      "symbol": "BCHUSDT",
+      "code": "BCH",
+      "lot": 0.01,
+      "min_qty": 0.01,
+      "ctVal": 0.1
+    },
+    {
+      "symbol": "ZECUSDT",
+      "code": "ZEC",
+      "lot": 0.01,
+      "min_qty": 0.01,
+      "ctVal": 0.1
+    },
+    {
+      "symbol": "LTCUSDT",
+      "code": "LTC",
+      "lot": 0.01,
+      "min_qty": 0.01,
+      "ctVal": 0.1
+    },
+    {
+      "symbol": "NEARUSDT",
+      "code": "NEAR",
+      "lot": 0.1,
+      "min_qty": 0.1,
+      "ctVal": 1
+    },
+    {
+      "symbol": "ADAUSDT",
+      "code": "ADA",
+      "lot": 1,
+      "min_qty": 1,
+      "ctVal": 10
+    },
+    {
+      "symbol": "LINKUSDT",
+      "code": "LINK",
+      "lot": 0.1,
+      "min_qty": 0.1,
+      "ctVal": 1
+    },
+    {
+      "symbol": "FILUSDT",
+      "code": "FIL",
+      "lot": 0.1,
+      "min_qty": 0.1,
+      "ctVal": 1
+    },
+    {
+      "symbol": "SUIUSDT",
+      "code": "SUI",
+      "lot": 1,
+      "min_qty": 1,
+      "ctVal": 10
+    },
+    {
+      "symbol": "UNIUSDT",
+      "code": "UNI",
+      "lot": 0.1,
+      "min_qty": 0.1,
+      "ctVal": 1
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "code": "PEPE",
+      "lot": 10000,
+      "min_qty": 10000,
+      "ctVal": 100000
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "code": "HYPE",
+      "lot": 0.01,
+      "min_qty": 0.01,
+      "ctVal": 0.1
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "code": "TRUMP",
+      "lot": 0.1,
+      "min_qty": 0.1,
+      "ctVal": 1
+    },
+    {
+      "symbol": "PIUSDT",
+      "code": "PI",
+      "lot": 1,
+      "min_qty": 1,
+      "ctVal": 10
+    },
+    {
+      "symbol": "WLDUSDT",
+      "code": "WLD",
+      "lot": 0.1,
+      "min_qty": 0.1,
+      "ctVal": 1
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "code": "PUMP",
+      "lot": 100,
+      "min_qty": 100,
+      "ctVal": 1000
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "code": "XAUT",
+      "lot": 0.001,
+      "min_qty": 0.001,
+      "ctVal": 0.01
+    },
+    {
+      "symbol": "DOODUSDT",
+      "code": "DOOD",
+      "lot": 100,
+      "min_qty": 100,
+      "ctVal": 1000
+    },
+    {
+      "symbol": "SSVUSDT",
+      "code": "SSV",
+      "lot": 0.1,
+      "min_qty": 0.1,
+      "ctVal": 1
+    },
+    {
+      "symbol": "BNBUSDT",
+      "code": "BNB",
+      "lot": 0.01,
+      "min_qty": 0.01,
+      "ctVal": 0.1
+    }
+  ],
+  "engine": {
+    "mode": "veto_only",
+    "never_override_bot1_entry_sl_tp": true
+  },
+  "layout": {
+    "api_token_block": "paling_bawah_setup_sekali_saja",
+    "pending_limit_daily_loss_engine_validation": "di_bawah_veto_bukan_di_atas_tombol_merah"
+  }
+}
